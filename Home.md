@@ -1,1 +1,1 @@
-Welcome to the uial wiki!
+Welcome to the UIAL wiki!
