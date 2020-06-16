@@ -1,5 +1,3 @@
-# Syntax Guide
-
 ## Base Interactions
 
 Base Interactions are defined using the name of a core interaction or the name of a high-level (named) interaction, followed by parantheses, which can optionally contain parameters.
