@@ -2,7 +2,7 @@
 
 Base Interactions are defined using the name of a core interaction or the name of a high-level (named) interaction, followed by parantheses, which can optionally contain parameters.
 
-Base Interactions must be prefixed by two colons (`::`) and, optionally, a conytext in which the interaction should be executed.
+Base Interactions must be prefixed by two colons (`::`) and, optionally, a context in which the interaction should be executed.
 If no context is provided, the current context in which the interaction is used.
 For example, if a high-level interaction is defined within a context and one of its base interactions doesn't specify a context, the context parent context of the interaction would be used.
 There are also some rare core interactions which do not require a context, such as `Wait()`.
