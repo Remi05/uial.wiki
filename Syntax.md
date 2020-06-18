@@ -66,7 +66,7 @@ interaction MyInteraction:
 
 ## Conditions
 
-Conditions are defined by writing the name of a property followed by the equal sign (`=`) and the property value (either a litteral or a refernce). 
+Conditions are defined by writing the name of a property followed by the equal sign (`=`) and the property value (either a literal or a reference). 
 If a condition has multiple properties, they must be seperated by a comma (`,`).
 
 General Format:
@@ -194,32 +194,32 @@ scenario MyScenario:
 
 ## Values
 
-### Litterals
+### Literals
 
-Litteral values are defined by putting a value between quotes (`""`). 
+Literal values are defined by putting a value between quotes (`""`). 
 
-Litteral values can represent text, numbers, element control types, and other types used by core interactions.
+Literal values can represent text, numbers, element control types, and other types used by core interactions.
 
 General Format:
 ```
-"<litteral_value>"
+"<literal_value>"
 ```
 
 Examples:
 ```
-// Litteral used in a condition.
+// Literal used in a condition.
 interaction MyInteraction:
    Button[Name="MyButton"]::Invoke()
 
-// Litteral used as an interaction parameter.
+// Literal used as an interaction parameter.
 scenario MyScenario:
-    MySearchBox::SetTextValue("SomeLitteralValue")
+    MySearchBox::SetTextValue("SomeLiteralValue")
 
-// Litteral values can be numbers.
+// Literal values can be numbers.
 scenario MyScenario:
     Slider[Name="MySlider"]::SetRangeValue("0.5")
 
-// Litteral values can be control types.
+// Literal values can be control types.
 context MyContext [ControlType="Button"]:
     ...
 ```
@@ -228,7 +228,7 @@ context MyContext [ControlType="Button"]:
 
 Reference values are defined using the dollar sign (`$`) followed by the reference's name.
 
-Reference values can refer to any type that a litteral value can hold (text, number, control type, etc.).
+Reference values can refer to any type that a literal value can hold (text, number, control type, etc.).
 
 General Format:
 ```
