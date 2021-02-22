@@ -170,6 +170,28 @@ interaction MyInteraction($editName, $editValue):
 ```
 
 
+## Modules
+
+Modules are binaries (eg. DLLs) that export `IInteractionProvider` types, which are then dynamically loaded at runtime, providing support for new base interactions without modifying the runtime core, the CLI, or the Live interpreter.
+
+Modules are imported using the `module` identifier followed by the name you want to give the module and the path to the binary in quotes within parentheses.
+
+```
+// Module with binary in the same folder as the script.
+module MyModule("MyModule.dll")
+
+// Module with binary in location relative to the current script.
+module MyModuleWithRelativePath("..\somefolder\MyModule.dll")
+
+// Module with absolute binary path.
+module MyModuleWithAbsolutePath("C:\somefolder\MyModule.dll")
+
+// Using a base interaction defined in an imported module.
+module MyModule("MyModule.dll")
+scenario MyModuleScenario:
+    ::MyModuleInteraction() //MyModuleInteraction is defined in MyModule.dll and exposed via an exported IInteractionProvider.
+```
+
 ## Scenarios
 
 Scenarios are defined using the `scenario` identifier followed the name you want to give the scenario.
