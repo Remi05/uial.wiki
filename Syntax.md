@@ -91,7 +91,7 @@ Contexts are defined using the identifier `context` followed by the name you wan
 
 General format: 
 ```
-context <context_name>(<params>) [<root_condition>] {<unique_condition>}:
+context <context_name>(<params>) [<condition>]:
 <body>
 ```
 
@@ -103,9 +103,7 @@ context MyContextWithParams($myParam1, $myParam2):
 
 context MyContextWithRootCondition [ControlType="Pane", Name="MyPane"]:
 
-context MyContextWithUniqueCondition {ControlType="TitleBar", Name="MyTitleBar"}:
-
-context MyContextWithEverythigng($myParam) [Name="MyRootElement"] {Name="MyUniqueElement"}:
+context MyContextWithEverythigng($myParam) [Name="MyRootElement"]:
 ```
 
 You can also use context parameters in the context's conditions:
