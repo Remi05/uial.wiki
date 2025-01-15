@@ -1,4 +1,4 @@
-The live console supports live querying of the UI using conditions along with context definitions (though limited to single lines) and imports. 
+The live console supports live querying of the UI using conditions along with context definitions (though limited to single lines) and imports. It can also perform interactions with the UI.
 
 ## Commands
 - `cls `/ `clear `: Clears the console window.
