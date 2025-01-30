@@ -15,6 +15,9 @@ The live console supports live querying of the UI using conditions along with co
 - `frompoint` : Shows the element at the specified location.
 - `set-context` / `cd` : Sets the current context to the specified context/element (used for navigating the UI tree and/or defining sub-contexts).
 - `run` : Runs the specified scenario (only provide the scenario name, without parentheses).
+- `known` : Lists the named contexts under the specified context, if no context is specified the current context is used.
+- `actions` : Lists the base interactions which are available in the specified context, if no context is specified the current context is used.
+- `scenarios` : Lists the known scenarios in the execution context.
 - `import-catalog` : Imports the specified script from github.com/Remi05/uial_catalog (the script needs to be specified as the file path relative to the repo root, e.g. `import-catalog windows11/taskbar.uial`).
 
 ## Navigating the UI tree
